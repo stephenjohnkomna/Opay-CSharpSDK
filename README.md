@@ -204,3 +204,11 @@ See **CONTRIBUTING.md** for guidelines and open a ticket in **Issues** for bugs/
 ## License
 
 This project is licensed under the **MIT License** — see [LICENSE](LICENSE).
+
+## Disclaimer
+
+This project is an independent open-source Software Development Kit (SDK) created for educational and developer use.  
+It is **not affiliated with, endorsed by, or sponsored by OPay or any of its subsidiaries**.  
+The SDK is provided under the MIT License “as is,” without warranty of any kind.  
+
+⚠️ Please do **not** submit real personal information, passwords, or production API keys in public repositories or demo environments related to this project.
