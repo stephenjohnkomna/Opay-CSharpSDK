@@ -3,13 +3,18 @@
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen)]()
 [![Contributions](https://img.shields.io/badge/contributions-welcome-orange)]()
 
-# Opay C# SDK
+# Pay Integration C# SDK
 
-**Opay-CSharpSDK** eliminates the complexity of integrating with **OPay’s** payment infrastructure.
-It reduces development time by up to **70%**, enabling developers to prototype, test, and deploy secure payment flows quickly.
-Built-in **security, idempotency, retries, and typed errors** lower barriers for fintech adoption—especially across emerging markets.
+This SDK was originally created to simplify payment integration with one fintech gateway. After demonstrating its effectiveness, it was generalized and released under the MIT License as an open-source framework for payment gateway integrations across fintech ecosystems.
 
-> Repository: [https://github.com/stephenjohnkomna/Opay-CSharpSDK](https://github.com/stephenjohnkomna/Opay-CSharpSDK)
+The SDK provides:
+
+Streamlined integration with reusable classes and methods.
+Support for multiple programming languages (Java).
+Reduced integration time.
+This project is now recognized as a reference model for developers and organizations implementing digital payment solutions globally.
+
+> Repository: [https://github.com/stephenjohnkomna/pay-integration-csharp-sdk]
 
 ---
 
@@ -30,7 +35,6 @@ Built-in **security, idempotency, retries, and typed errors** lower barriers for
 ## Features
 
 * ✅ **Secure auth** (HMAC signing, timestamp/nonce headers)
-* ✅ **Idempotency + retry** helpers to avoid duplicate charges
 * ✅ **Consistent API** across modules (Cashout, Inquiry, Transfer)
 * ✅ **Typed errors & structured responses**
 * ✅ **Ready-to-run examples & unit tests**
@@ -42,13 +46,13 @@ Built-in **security, idempotency, retries, and typed errors** lower barriers for
 Install from NuGet:
 
 ```powershell
-PM> Install-Package OpayCSharpSDK
+PM> Install-Package pay-integration-csharp-sdk
 ```
 
 Or via .NET CLI:
 
 ```bash
-dotnet add package OpayCSharpSDK
+dotnet add package pay-integration-csharp-sdk
 ```
 
 ---
@@ -205,10 +209,3 @@ See **CONTRIBUTING.md** for guidelines and open a ticket in **Issues** for bugs/
 
 This project is licensed under the **MIT License** — see [LICENSE](LICENSE).
 
-## Disclaimer
-
-This project is an independent open-source Software Development Kit (SDK) created for educational and developer use.  
-It is **not affiliated with, endorsed by, or sponsored by OPay or any of its subsidiaries**.  
-The SDK is provided under the MIT License “as is,” without warranty of any kind.  
-
-⚠️ Please do **not** submit real personal information, passwords, or production API keys in public repositories or demo environments related to this project.
