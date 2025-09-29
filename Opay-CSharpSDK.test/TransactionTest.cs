@@ -5,13 +5,13 @@ using Newtonsoft.Json;
 using Newtonsoft.Json.Bson;
 using Newtonsoft.Json.Linq;
 using NUnit.Framework;
-using Opay_CSharpSDK.lib.core;
-using Opay_CSharpSDK.lib.core.Infrastructure;
-using Opay_CSharpSDK.lib.core.Interfaces;
-using Opay_CSharpSDK.lib.core.modules.Infrastructure;
-using Opay_CSharpSDK.lib.core.Modules;
+using pay_integration_CSharpSDK.lib.core;
+using pay_integration_CSharpSDK.lib.core.Infrastructure;
+using pay_integration_CSharpSDK.lib.core.Interfaces;
+using pay_integration_CSharpSDK.lib.core.modules.Infrastructure;
+using pay_integration_CSharpSDK.lib.core.Modules;
 
-namespace Opay_CSharpSDK.test
+namespace pay_integration_CSharpSDK.test
 {
     [TestFixture]
     public class TransactionTest
