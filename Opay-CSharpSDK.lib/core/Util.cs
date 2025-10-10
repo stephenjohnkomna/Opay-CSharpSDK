@@ -5,7 +5,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Newtonsoft.Json;
 
-namespace Opay_CSharpSDK.lib.core
+namespace pay_integration_CSharpSDK.lib.core
 {
     public class Util
     {

@@ -6,10 +6,10 @@ using System.Net.Http.Headers;
 using System.Text;
 using System.Threading.Tasks;
 using Newtonsoft.Json.Linq;
-using Opay_CSharpSDK.lib.core.Infrastructure;
+using pay_integration_CSharpSDK.lib.core.Infrastructure;
 using RestSharp;
 
-namespace Opay_CSharpSDK.lib.core.modules.Infrastructure
+namespace pay_integration_CSharpSDK.lib.core.modules.Infrastructure
 {
     public class ConnectionClient : IConnectionClient
     {

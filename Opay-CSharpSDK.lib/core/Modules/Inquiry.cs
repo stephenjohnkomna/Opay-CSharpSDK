@@ -2,11 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using Newtonsoft.Json.Linq;
-using Opay_CSharpSDK.lib.core.Infrastructure;
-using Opay_CSharpSDK.lib.core.Interfaces;
-using Opay_CSharpSDK.lib.core.modules.Infrastructure;
+using pay_integration_CSharpSDK.lib.core.Infrastructure;
+using pay_integration_CSharpSDK.lib.core.Interfaces;
+using pay_integration_CSharpSDK.lib.core.modules.Infrastructure;
 
-namespace Opay_CSharpSDK.lib.core.Modules
+namespace pay_integration_CSharpSDK.lib.core.Modules
 {
     public class Inquiry : IInquiry
     {
@@ -18,19 +18,19 @@ namespace Opay_CSharpSDK.lib.core.Modules
     }
 
     public Task<JObject> balanceForAllAccount() {
-        return this._connectionClient.makePostRequestAsync(Endpoint.OPAY_INQUIRY_BALANCE_FOR_ALL_ACCOUNT);
+        return this._connectionClient.makePostRequestAsync(Endpoint.PAYMENT_PROVIDER_INQUIRY_BALANCE_FOR_ALL_ACCOUNT);
     }
 
     public Task<JObject> validateMerchant(SortedDictionary<String, Object> param) {
-        return this._connectionClient.makePostRequestAsync(param,Endpoint.OPAY_INQUIRY_VALIDATE_MERCHANT);
+        return this._connectionClient.makePostRequestAsync(param,Endpoint.PAYMENT_PROVIDER_INQUIRY_VALIDATE_MERCHANT);
     }
 
     public Task<JObject> validateUser(SortedDictionary<String, Object> param) {
-        return this._connectionClient.makePostRequestAsync(param,Endpoint.OPAY_INQUIRY_VALIDATE_USER);
+        return this._connectionClient.makePostRequestAsync(param,Endpoint.PAYMENT_PROVIDER_INQUIRY_VALIDATE_USER);
     }
 
     public Task<JObject> verifyAccountAndReturnAllocatedAccountName(SortedDictionary<String, Object> param) {
-        return this._connectionClient.makePostRequestAsync(param,Endpoint.OPAY_INQUIRY_VERIFY_ACCOUNT_AND_RETURN_ALLOCATEDACCOUNTNAME);
+        return this._connectionClient.makePostRequestAsync(param,Endpoint.PAYMENT_PROVIDER_INQUIRY_VERIFY_ACCOUNT_AND_RETURN_ALLOCATEDACCOUNTNAME);
     }
     }
 }
