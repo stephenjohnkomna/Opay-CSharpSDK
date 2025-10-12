@@ -12,7 +12,6 @@ The SDK provides:
 Streamlined integration with reusable classes and methods.
 Support for multiple programming languages (Java).
 Reduced integration time.
-This project is now recognized as a reference model for developers and organizations implementing digital payment solutions globally.
 
 > Repository: [https://github.com/stephenjohnkomna/pay-integration-csharp-sdk]
 
